@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/TicTacToeReact/static/css/main.425e64e0.css",
+    "main.js": "/TicTacToeReact/static/js/main.8b75f45a.js",
+    "static/js/453.6199c190.chunk.js": "/TicTacToeReact/static/js/453.6199c190.chunk.js",
+    "static/media/back.png": "/TicTacToeReact/static/media/back.bcc25c0bde468907d655.png",
+    "static/media/cross.png": "/TicTacToeReact/static/media/cross.7de1c8be42dde79eafd5.png",
+    "static/media/circle.png": "/TicTacToeReact/static/media/circle.10e24b3dcd07a5598fc1.png",
+    "index.html": "/TicTacToeReact/index.html",
+    "main.425e64e0.css.map": "/TicTacToeReact/static/css/main.425e64e0.css.map",
+    "main.8b75f45a.js.map": "/TicTacToeReact/static/js/main.8b75f45a.js.map",
+    "453.6199c190.chunk.js.map": "/TicTacToeReact/static/js/453.6199c190.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.425e64e0.css",
+    "static/js/main.8b75f45a.js"
+  ]
+}
